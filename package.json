@@ -1,0 +1,19 @@
+{
+  "name": "workout-tracker-pro",
+  "version": "1.0.0",
+  "description": "Aplicación de seguimiento de entrenamiento con progresión científica",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["workout", "fitness", "training"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "better-sqlite3": "^9.2.2",
+    "cors": "^2.8.5"
+  }
+}
